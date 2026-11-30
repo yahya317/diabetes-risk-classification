@@ -35,3 +35,16 @@ uv pip install -r requirements.txt
 Then launch Jupyter with `jupyter lab` and pick the `.venv` kernel.
 
 If you add a new package, install it into your environment and regenerate the file with `pip freeze > requirements.txt` (or `uv pip freeze > requirements.txt`), then let the group know.
+
+## Individual Modeling Responsibilities
+
+- Student 1: [Hailey Kim]
+  - Penalized Logistic Regression
+  - Support Vector Machine
+
+- Student 2: Lydia Lee
+  - Random Forest Classifier
+  - Histogram-Based Gradient Boosting Classifier
+
+- Student 3: [Yahya Naeem]
+  - PyTorch Neural Network
