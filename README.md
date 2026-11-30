@@ -1,12 +1,23 @@
 # diabetes-risk-classification
 
-## Setup: installing the required libraries
+DS 4021 final project: predicting whether a person has diabetes or prediabetes (`Diabetes_binary`) from the CDC BRFSS 2015 health and lifestyle survey indicators, comparing a penalized logistic regression, an SVM, a random forest, a boosting model, and a PyTorch neural network.
 
-This project uses **Python 3.13**. All packages (pandas, NumPy, scikit-learn, matplotlib, seaborn, PyTorch, JupyterLab, etc.) are pinned in `requirements.txt` so everyone runs the same versions.
+## Repository contents
 
-From the root of the repository, create a virtual environment and install everything with **one** of the options below.
+This repository holds everything for the project: the data (working set and held-out reporting set), the script that creates them, the descriptive analysis, each member's modeling notebook, the final reporting-set evaluation, outputs, and the final report.
 
-**Option A: standard `venv` + `pip` (no extra tools needed)**
+### Section 1: Software and platform
+
+- **Python:** 3.13
+- **Notebooks:** Jupyter (JupyterLab 4.6, ipykernel 7.4)
+- **Packages:** pandas 3.1, NumPy 2.5, scikit-learn 1.9, matplotlib 3.11, seaborn 0.13, PyTorch (≥ 2.11), kagglehub 1.0 (data download), imbalanced-learn 0.14. Exact versions are pinned in `requirements.txt`.
+- **Operating system:** macOS
+
+#### Setting up the environment
+
+From the root of the repository, create a virtual environment and install the packages with **one** of the options below.
+
+**Option A: standard `venv` + `pip`**
 
 macOS / Linux:
 
@@ -24,7 +35,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-**Option B: `uv` (faster, if you have it installed)**
+**Option B: `uv`**
 
 ```bash
 uv venv --python 3.13
@@ -32,19 +43,44 @@ source .venv/bin/activate
 uv pip install -r requirements.txt
 ```
 
-Then launch Jupyter with `jupyter lab` and pick the `.venv` kernel.
+Then launch Jupyter with `jupyter lab` and select the `.venv` kernel.
 
-If you add a new package, install it into your environment and regenerate the file with `pip freeze > requirements.txt` (or `uv pip freeze > requirements.txt`), then let the group know.
+#### Getting the data
 
-## Individual Modeling Responsibilities
+`Data/working_set.csv` and `Data/reporting_set.csv` are already in the repository. To recreate them, or to download the full dataset locally (it is git-ignored), run:
 
-- Student 1: Hailey Kim 
-  - Penalized Logistic Regression
-  - Support Vector Machine
+```bash
+python Data/download_split.py
+```
 
-- Student 2: Lydia Lee
-  - Random Forest Classifier
-  - Histogram-Based Gradient Boosting Classifier
+The script downloads `diabetes_binary_health_indicators_BRFSS2015.csv` from [Kaggle](https://www.kaggle.com/datasets/alexteboul/diabetes-health-indicators-dataset) and makes a stratified 80/20 split (`random_state=42`). Existing files are never overwritten.
 
-- Student 3: Yahya Naeem
-  - PyTorch Neural Network
+### Section 2: Map of the documentation
+
+```
+diabetes-risk-classification/
+├── README.md                      # this file
+├── requirements.txt               # pinned Python packages
+├── .gitignore
+├── Data/
+│   ├── download_split.py          # downloads the Kaggle CSV and creates the 80/20 split
+│   ├── working_set.csv            # 80% working/training set (202,944 rows), used for EDA and model training
+│   └── reporting_set.csv          # 20% held-out reporting set (50,736 rows), used ONLY in the final evaluation
+├── NOTEBOOKS/
+│   └── initial_eda.ipynb          # dataset description for the project prerequisite document
+├── OUTPUTS/
+│   └── place.txt                  # placeholder; figures and tables will be saved here
+└── Project-Instructions/
+    ├── project_goal_and_dataset_establishment.md
+    ├── final_project_individual_component.md
+    ├── final_project_group_component.md
+    └── plce.txt                   # placeholder
+```
+
+### Section 3: Group member responsibilities
+
+| Group member | Modeling assignment |
+|---|---|
+| Hailey Kim | Penalized logistic regression and Support Vector Machine |
+| Lydia Lee | Random Forest (bagging) and Histogram-Based Gradient Boosting (boosting) |
+| Yahya Naeem | Neural network implemented and trained in PyTorch |
