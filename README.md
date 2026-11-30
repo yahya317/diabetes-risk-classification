@@ -38,7 +38,7 @@ If you add a new package, install it into your environment and regenerate the fi
 
 ## Individual Modeling Responsibilities
 
-- Student 1: [Hailey Kim]
+- Student 1: Hailey Kim 
   - Penalized Logistic Regression
   - Support Vector Machine
 
@@ -46,5 +46,5 @@ If you add a new package, install it into your environment and regenerate the fi
   - Random Forest Classifier
   - Histogram-Based Gradient Boosting Classifier
 
-- Student 3: [Yahya Naeem]
+- Student 3: Yahya Naeem
   - PyTorch Neural Network
