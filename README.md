@@ -67,7 +67,10 @@ diabetes-risk-classification/
 │   ├── working_set.csv            # 80% working/training set (202,944 rows), used for EDA and model training
 │   └── reporting_set.csv          # 20% held-out reporting set (50,736 rows), used ONLY in the final evaluation
 ├── NOTEBOOKS/
-│   └── initial_eda.ipynb          # dataset description for the project prerequisite document
+│   ├── initial_eda.ipynb          # dataset description for the project prerequisite document
+│   ├── logreg_svm.ipynb           # Hailey Kim: penalized logistic regression + SVM
+│   ├── ensemble_models.ipynb      # Lydia Lee: Random Forest + Histogram-Based Gradient Boosting
+│   └── Neural_Network.ipynb       # Yahya Naeem: PyTorch neural network
 ├── OUTPUTS/
 │   └── place.txt                  # placeholder; figures and tables will be saved here
 └── Project-Instructions/
