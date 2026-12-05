@@ -68,6 +68,7 @@ diabetes-risk-classification/
 │   └── reporting_set.csv          # 20% held-out reporting set (50,736 rows), used ONLY in the final evaluation
 ├── NOTEBOOKS/
 │   ├── initial_eda.ipynb          # dataset description for the project prerequisite document
+│   ├── descriptive_analysis.ipynb # group: exploratory visualizations and summary statistics (working set)
 │   ├── logreg_svm.ipynb           # Hailey Kim: penalized logistic regression + SVM
 │   ├── ensemble_models.ipynb      # Lydia Lee: Random Forest + Histogram-Based Gradient Boosting
 │   └── Neural_Network.ipynb       # Yahya Naeem: PyTorch neural network
