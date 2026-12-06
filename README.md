@@ -71,7 +71,8 @@ diabetes-risk-classification/
 │   ├── descriptive_analysis.ipynb # group: exploratory visualizations and summary statistics (working set)
 │   ├── logreg_svm.ipynb           # Hailey Kim: penalized logistic regression + SVM
 │   ├── ensemble_models.ipynb      # Lydia Lee: Random Forest + Histogram-Based Gradient Boosting
-│   └── Neural_Network.ipynb       # Yahya Naeem: PyTorch neural network
+│   ├── Neural_Network.ipynb       # Yahya Naeem: PyTorch neural network
+│   └── final_evaluation.ipynb     # group: model comparison + final evaluation of the selected model on the reporting set
 ├── OUTPUT/                                     # key figures saved from the notebooks (all also shown inline)
 │   ├── eda_class_balance.png                   # descriptive analysis: target class balance
 │   ├── eda_top5_feature_differences.png        # descriptive analysis: top 5 standardized differences by diabetes status
@@ -81,7 +82,9 @@ diabetes-risk-classification/
 │   ├── eda_correlation_heatmap.png             # descriptive analysis: correlation matrix
 │   ├── eda_correlation_with_target.png         # descriptive analysis: each feature's correlation with the target
 │   ├── nn_confusion_matrix_best_config.png     # neural network: CV confusion matrix, best config
-│   └── nn_train_vs_val_loss_best_config.png    # neural network: training vs validation loss, best config
+│   ├── nn_train_vs_val_loss_best_config.png    # neural network: training vs validation loss, best config
+│   ├── final_cv_model_comparison.png           # final evaluation: mean CV ROC-AUC of every model's best config
+│   └── final_reporting_set_evaluation.png      # final evaluation: reporting-set confusion matrix and ROC curve
 └── Project-Instructions/
     ├── project_goal_and_dataset_establishment.md
     ├── final_project_individual_component.md
