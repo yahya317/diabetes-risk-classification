@@ -60,6 +60,7 @@ The script downloads `diabetes_binary_health_indicators_BRFSS2015.csv` from [Kag
 ```
 diabetes-risk-classification/
 ├── README.md                      # this file
+├── final_report.pdf               # final project report (2 pages): question, methods, CV results, reporting-set evaluation, discussion
 ├── requirements.txt               # pinned Python packages
 ├── .gitignore
 ├── Data/
